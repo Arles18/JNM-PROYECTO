@@ -1,0 +1,17 @@
+<div class="detail-container">
+  @if (vehicle(); as v) {
+    <div class="vehicle-card">
+      <h1>{{ v.name }}</h1>
+      <img [src]="v.imagePath" [alt]="v.name" class="vehicle-image">
+      <p>Categoría: {{ v.category }}</p>
+    </div>
+  } @else if (vehicleNotFound()) {
+    <div class="not-found-card">
+      <h2>Vehículo no encontrado</h2>
+      <p>El modelo que buscas no existe o ha sido movido.</p>
+      <a href="/" class="back-button">Volver al inicio</a>
+    </div>
+  } @else {
+    <p>Cargando modelo...</p>
+  }
+</div>

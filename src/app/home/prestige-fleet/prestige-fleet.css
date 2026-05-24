@@ -1,0 +1,55 @@
+.fleet-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.fleet-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.car-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-10px);
+}
+
+.car-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+.car-card h3 {
+  font-size: 1.5rem;
+  margin: 1.5rem 0;
+  color: #333;
+}
+
+.details-button {
+  display: inline-block;
+  background-color: #333;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-bottom: 1.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.details-button:hover {
+  background-color: #555;
+}

@@ -1,0 +1,17 @@
+<header>
+  <div class="logo-container">
+    <img src="assets/logo.png" alt="JNM Logo" class="logo" />
+  </div>
+  <nav>
+    <ul>
+      <li><a routerLink="/" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">INICIO</a></li>
+      <li><a routerLink="/about-jnm" routerLinkActive="active-link">ACERCA DE JNM</a></li>
+      <li><a routerLink="/clients" routerLinkActive="active-link" class="clients-link">CLIENTES</a></li>
+      <li><a routerLink="/contact" routerLinkActive="active-link">CONTACTO</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>

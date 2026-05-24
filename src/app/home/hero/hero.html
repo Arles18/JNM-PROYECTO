@@ -1,0 +1,18 @@
+<div class="hero-container">
+  <div class="hero-text">
+    <h1>BIENVENIDO A JNM MOBILITY.</h1>
+    <p>El futuro de la velocidad, elevado.</p>
+
+    <div class="cta-container">
+      @if (vehicles().length > 0) {
+        <select (change)="onVehicleSelect($event)" [value]="selectedVehicleId()">
+          @for (vehicle of vehicles(); track vehicle.id) {
+            <option [value]="vehicle.id">{{ vehicle.name }}</option>
+          }
+        </select>
+        <button class="cta-button" (click)="navigateToVehicle()">VER MODELO</button>
+      }
+    </div>
+
+  </div>
+</div>

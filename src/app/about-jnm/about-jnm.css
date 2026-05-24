@@ -1,0 +1,67 @@
+:host {
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+
+.about-jnm-container {
+  width: 100%;
+  height: 100%;
+  background-image: url('../../assets/fondoacercajnm.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+  color: white;
+}
+
+.text-section {
+  flex: 1 1 45%;
+  background-color: rgba(0, 0, 0, 0.55); 
+  padding: 2.5rem; 
+  border-radius: 12px; 
+  border: 1px solid rgba(255, 255, 255, 0.15); 
+  backdrop-filter: blur(4px); 
+  -webkit-backdrop-filter: blur(4px); 
+}
+
+h2 {
+  font-size: 0.85rem; /* Reduced font size */
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.showcase-section {
+  flex: 1 1 55%;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  padding-left: 2rem;
+}
+
+.vehicle-platform button {
+  background-color: #fdd835; 
+  border: none;
+  color: black;
+  padding: 12px 35px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 5px;
+  min-width: 150px;
+}

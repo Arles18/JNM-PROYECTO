@@ -1,0 +1,83 @@
+:host {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 70px); /* Adjust height to fill screen below nav */
+}
+
+.shop-container {
+  width: 100%;
+  height: 100%;
+  background-image: url('../../assets/fondotienda.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  color: white;
+  font-family: 'Roboto', sans-serif; /* Example font */
+}
+
+.shop-section {
+  flex: 1;
+  position: relative;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title-container {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.title-container h2 {
+  font-size: 2rem;
+  font-weight: 500;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  margin: 0;
+}
+
+.title-container p {
+  font-size: 1rem;
+  font-weight: 300;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+  margin: 0;
+}
+
+.item-labels span {
+  position: absolute;
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Left Section Labels */
+.label-relojes {
+  bottom: 15%;
+  left: 20%;
+}
+
+.label-chaquetas {
+  bottom: 25%;
+  left: 45%;
+}
+
+.label-maletas {
+  bottom: 30%;
+  right: 15%;
+}
+
+/* Right Section Labels */
+.right .title-container {
+  align-self: center;
+}
+
+.label-carros {
+  bottom: 10%;
+  left: 25%;
+}
+
+.label-motos {
+  bottom: 10%;
+  right: 20%;
+}

@@ -1,0 +1,10 @@
+.auth-section {
+  padding: 80px 0;
+  background-color: #e0e0e0;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}

@@ -1,0 +1,73 @@
+:host {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 70px); /* Full screen height minus navbar */
+}
+
+.contact-container {
+  width: 100%;
+  height: 100%;
+  background-image: url('../../assets/fondocontacto.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start; /* Changed from center to flex-start */
+  padding: 4rem 2rem; /* Added top padding */
+  color: white;
+  font-family: 'Roboto', sans-serif;
+}
+
+.contact-section {
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  text-align: center;
+}
+
+.left-section {
+  text-align: left;
+}
+
+.left-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.social-icons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.social-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.social-item img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0.5rem;
+}
+
+.social-item span {
+  font-size: 0.8rem;
+}
+
+.middle-section h3, .right-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.contact-info p, .location-info p {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: black;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  font-weight: 500;
+}

@@ -33,7 +33,8 @@ export class HeroComponent {
   navigateToVehicle(): void {
     const id = this.selectedVehicleId();
     if (id) {
-      this.router.navigate(['/vehicles', id]);
+      // CORRECTED: Changed '/vehicles' to '/vehicle'
+      this.router.navigate(['/vehicle', id]);
     }
   }
 }

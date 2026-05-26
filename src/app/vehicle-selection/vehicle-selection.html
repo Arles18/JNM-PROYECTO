@@ -1,19 +1,37 @@
 <div class="selection-container">
-  <!-- Car Content Section -->
-  <div class="content-section car-section">
-    <h2>CARROS</h2>
-    <div class="select-wrapper">
-      <label for="car-model">SELECCIONE SU MODELO DE INTERES</label>
-      <select id="car-model" name="car-model"></select>
-    </div>
-  </div>
+  <div class="selection-card">
+    <h1>Selección de Vehículo</h1>
+    <p>Explore nuestro catálogo y elija el modelo de su interés para ver más detalles.</p>
 
-  <!-- Motorcycle Content Section -->
-  <div class="content-section moto-section">
-    <h2>MOTOS</h2>
-    <div class="select-wrapper">
-      <label for="moto-model">SELECCIONE SU MODELO DE INTERES</label>
-      <select id="moto-model" name="moto-model"></select>
+    <!-- Sección para Carros -->
+    <div class="vehicle-group">
+      <h2>Carros</h2>
+      <label for="car-select">Elija un modelo de carro:</label>
+      <select id="car-select" (change)="onCarSelect($event)" aria-label="Seleccionar carro">
+        <option value="" disabled selected>-- Por favor, elija una opción --</option>
+        @for (car of cars(); track car.id) {
+          <option [value]="car.id">{{ car.name }}</option>
+        }
+      </select>
+      @if (selectedCarId()) {
+        <a [routerLink]="['/vehicle', selectedCarId()]" class="details-button">Ver Detalles del Carro</a>
+      }
     </div>
+
+    <!-- Sección para Motos -->
+    <div class="vehicle-group">
+      <h2>Motos</h2>
+      <label for="moto-select">Elija un modelo de moto:</label>
+      <select id="moto-select" (change)="onMotoSelect($event)" aria-label="Seleccionar moto">
+        <option value="" disabled selected>-- Por favor, elija una opción --</option>
+        @for (moto of motorcycles(); track moto.id) {
+          <option [value]="moto.id">{{ moto.name }}</option>
+        }
+      </select>
+      @if (selectedMotoId()) {
+        <a [routerLink]="['/vehicle', selectedMotoId()]" class="details-button">Ver Detalles de la Moto</a>
+      }
+    </div>
+
   </div>
 </div>

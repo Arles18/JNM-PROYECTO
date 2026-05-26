@@ -1,67 +1,139 @@
-:host {
-  display: block;
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
   width: 100%;
-  height: 100vh;
+  overflow-x: hidden;
+  font-family: 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
-.about-jnm-container {
-  width: 100%;
-  height: 100%;
-  background-image: url('../../assets/fondoacercajnm.png');
+.about-page-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: url('/assets/fondoacercajnm.png') no-repeat center center;
   background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.side-panel {
+  width: 28%; /* Ajusta el ancho según sea necesario */
+  height: 100%;
+  background: rgba(40, 40, 40, 0.5);
+  backdrop-filter: blur(8px);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   padding: 2rem;
-  box-sizing: border-box;
+  text-align: center;
 }
 
-.content-wrapper {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  max-width: 1400px;
-  color: white;
+.logo {
+  width: 120px;
+  margin-bottom: 2rem;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
 }
 
-.text-section {
-  flex: 1 1 45%;
-  background-color: rgba(0, 0, 0, 0.55); 
-  padding: 2.5rem; 
-  border-radius: 12px; 
-  border: 1px solid rgba(255, 255, 255, 0.15); 
-  backdrop-filter: blur(4px); 
-  -webkit-backdrop-filter: blur(4px); 
-}
-
-h2 {
-  font-size: 0.85rem; /* Reduced font size */
+.motto {
+  color: #f0f0f0;
+  font-size: 1.5rem; /* Aumentado para mayor impacto */
+  line-height: 1.5;
   font-weight: 300;
-  line-height: 1.6;
-  margin: 0;
+  max-width: 400px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
 }
 
-.showcase-section {
-  flex: 1 1 55%;
-  display: flex;
-  justify-content: center;
-  gap: 150px;
-  padding-left: 2rem;
+/* Contenedor para los enlaces absolutos */
+.interactive-links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
 }
 
-.vehicle-platform button {
-  background-color: #fdd835; 
-  border: none;
-  color: black;
-  padding: 12px 35px;
-  font-size: 1rem;
+.link-carros,
+.link-motos {
+  position: absolute;
+  text-decoration: none;
+  background-color: #fdd835; /* Un amarillo dorado */
+  color: #212121; /* Negro para el texto */
+  padding: 10px 30px;
   font-weight: bold;
+  border-radius: 20px;
+  font-size: 1rem;
   text-transform: uppercase;
-  cursor: pointer;
-  border-radius: 5px;
-  min-width: 150px;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+  border: 2px solid #212121;
+}
+
+.link-carros:hover,
+.link-motos:hover {
+  transform: scale(1.05) translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  background-color: #ffeb3b; /* Un amarillo más brillante al pasar el mouse */
+}
+
+/* Posicionamiento específico basado en la imagen */
+.link-carros {
+  top: 68%; 
+  left: 55%; 
+  transform: translate(-50%, -50%); 
+}
+
+.link-motos {
+  top: 75%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+/* Media queries para responsividad */
+@media (max-width: 1200px) {
+  .link-carros { left: 58%; }
+  .link-motos { left: 82%; }
+}
+
+@media (max-width: 992px) {
+  .side-panel {
+    width: 40%;
+  }
+  .link-carros { top: 65%; left: 60%; }
+  .link-motos { top: 72%; left: 85%; }
+}
+
+@media (max-width: 768px) {
+  .side-panel {
+    width: 100%;
+    height: 50%;
+    position: absolute;
+    top: 0;
+    background: rgba(20, 20, 20, 0.7);
+    justify-content: flex-end;
+    padding-bottom: 2rem;
+  }
+  .about-page-container {
+    align-items: flex-end;
+  }
+  .logo { display: none; } /* Ocultar el logo en pantallas pequeñas */
+  .motto { font-size: 1.2rem; }
+
+  .interactive-links {
+     position: relative;
+     width: 100%;
+     text-align: center;
+     display: flex;
+     justify-content: center;
+     gap: 1rem;
+     margin-top: -15vh; /* Ajuste para subir los botones */
+  }
+  .link-carros, .link-motos {
+    position: static;
+    transform: none;
+  }
 }

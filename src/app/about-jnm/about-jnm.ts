@@ -1,13 +1,11 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
-import { RouterModule } from '@angular/router'; // Import RouterModule
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-about-jnm',
+  imports: [RouterLink], // Importar RouterLink es necesario
   templateUrl: './about-jnm.html',
   styleUrls: ['./about-jnm.css'],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [
-    RouterModule // Add RouterModule to imports
-  ]
 })
-export class AboutJnmComponent {}
+export default class AboutJnmComponent {}

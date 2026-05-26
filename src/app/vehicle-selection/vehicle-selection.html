@@ -6,7 +6,7 @@
     <!-- Sección para Carros -->
     <div class="vehicle-group">
       <h2>Carros</h2>
-      <label for="car-select">Elija un modelo de carro:</label>
+      <label for="car-select">Elija un modelo de Carro:</label>
       <select id="car-select" (change)="onCarSelect($event)" aria-label="Seleccionar carro">
         <option value="" disabled selected>-- Por favor, elija una opción --</option>
         @for (car of cars(); track car.id) {
@@ -21,9 +21,9 @@
     <!-- Sección para Motos -->
     <div class="vehicle-group">
       <h2>Motos</h2>
-      <label for="moto-select">Elija un modelo de moto:</label>
+      <label for="moto-select">Elija un modelo de Moto:</label>
       <select id="moto-select" (change)="onMotoSelect($event)" aria-label="Seleccionar moto">
-        <option value="" disabled selected>-- Por favor, elija una opción --</option>
+        <option value="" disabled selected> Por favor, elija una opción </option>
         @for (moto of motorcycles(); track moto.id) {
           <option [value]="moto.id">{{ moto.name }}</option>
         }
